@@ -16,3 +16,5 @@ medicine.
 🧠 c-ResUNet for automated segmentation of neuronal cells in fluorescence microscopy images.
 
 🧪 Hidden Markov Model-based classification and structural validation of Kunitz-type protein domains.
+
+🧬 Genome-wide DNA methylation analysis of Illumina 450K arrays in R/Bioconductor: QC, normalization and differential methylation in Down syndrome blood samples.
