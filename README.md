@@ -13,6 +13,8 @@ medicine.
 
 
 ### Current Projects:
+📝 Claude Code skill: an evidence-driven, step-by-step method for ML projects, from EDA to final notebooks and slides.
+
 🧠 c-ResUNet for automated segmentation of neuronal cells in fluorescence microscopy images.
 
 🧪 Hidden Markov Model-based classification and structural validation of Kunitz-type protein domains.
