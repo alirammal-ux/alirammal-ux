@@ -3,7 +3,7 @@
 
 ## About
  
-Bioinformatics student with a strong interest in machine learning and data analysis applied to clinical research and personalised
+Bioinformatician with a strong interest in machine learning and data analysis applied to clinical research and personalised
 medicine.
 
 ### Skills & Tools:
